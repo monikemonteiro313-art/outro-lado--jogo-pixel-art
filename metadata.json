@@ -1,0 +1,6 @@
+{
+  "name": "Ecos do Outro Lado — Episódio 1",
+  "description": "Aventura narrativa e furtividade gótica em pixel art: ajude uma garota de 10 anos a escapar do orfanato durante a madrugada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-pixel: 'Pixelify Sans', monospace;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  body {
+    font-family: var(--font-pixel);
+    background-color: #05070a;
+    color: #f1ece6;
+    overflow-x: hidden;
+  }
+}
+
+.font-gothic {
+  font-family: var(--font-display);
+}
+
+.font-pixel {
+  font-family: var(--font-pixel);
+}
+
+.font-code {
+  font-family: var(--font-mono);
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.retro-dialogue-box {
+  background: rgba(9, 13, 22, 0.96);
+  border: 2px solid #f1ece6;
+  box-shadow:
+    inset 0 0 0 2px #090d16,
+    inset 0 0 0 4px #8B1E24,
+    0 12px 32px rgba(0, 0, 0, 0.85);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
